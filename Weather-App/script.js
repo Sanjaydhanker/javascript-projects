@@ -22,8 +22,6 @@ async function checkWeather(city) {
     return false;
   }
   const data = await response.json();
-  console.log(data.weather[0].main);
-
   cityName.textContent = data.name;
   cityTemp.textContent = Math.round(data.main.temp) + "°C";
   humidity.textContent = data.main.humidity + "%";
